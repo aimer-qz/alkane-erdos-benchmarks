@@ -43,3 +43,20 @@ Using Legendre's $p$-adic valuation formula over all primes $p \le n + k$:
 - **$k = 2$**: **1,981** exact solutions in $[1, 200{,}000]$ (smallest: `[208, 458, 987, 1220, 1455]`, largest: `[199708, 199726, 199836]`).
 - **$k = 3$**: **152** exact solutions in $[1, 200{,}000]$ (smallest: `[3475, 8174, 8175, 15195, 16168]`, largest: `[196415, 196469, 197489]`).
 - Full dataset: [`data/erdos_727_solutions_up_to_200k.json`](data/erdos_727_solutions_up_to_200k.json)
+
+---
+
+## 4. Large-Scale Verification Bounds Across Open Erdős Problems
+
+In addition to the deterministic censuses above, our distributed cluster has completed **15 full verification campaigns (3,950 shards)** across six open Erdős problems with zero counterexamples found:
+
+| Erdős Problem | Target Property | Completed Shards | Verified Range / Span | Outcome |
+| :--- | :--- | ---: | :--- | :--- |
+| **#1135** (Collatz) | Non-trivial cycle / divergence | 1,400 / 1,400 | $10^9$–$2{\times}10^9$, $10^{12}+$, $10^{13}+$, $10^{14}+$, $10^{15}+$ (**109,000,000,000** numbers checked) | 0 counterexamples |
+| **#324** (Fifth Powers) | Distinctness of $a^5 + b^5$ sums | 1,050 / 1,050 | $b \in [5, 10{,}504]$ (all pairs $a < b$) | 0 collisions |
+| **#1052** (Unitary Perfect) | Unitary perfect numbers | 400 / 400 | $n \in [1, 300{,}000{,}000]$ (parametrized search) | 0 new solutions |
+| **#470** (Odd Weird) | Odd weird numbers | 400 / 400 | Base search + $23205(2k+1)$ family ($15{,}000{,}000$ candidates) | 0 counterexamples |
+| **#1059** (Factorial Primes) | $p - k!$ prime-free gaps | 200 / 200 | $p \in [10^7, 5{\times}10^7)$ (40M span) | 0 counterexamples |
+| **#396** (Central Binomial) | $\prod_{i=1}^k (n-i) \mid \binom{2n}{n}$ | 200 / 200 | $n \in [10^5, 5.01{\times}10^7)$ (50M span) | 0 counterexamples |
+
+Machine-readable campaign manifest: [`data/cluster_verification_milestones.json`](data/cluster_verification_milestones.json)

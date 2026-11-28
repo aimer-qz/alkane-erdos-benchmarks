@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-11-28 21:51:24 +08:00",
+  "completed_track_a_campaigns": {
+    "track_a_erdos_470_odd_weird": {
+      "name": "Erdős Problem #470 ($10 Prize): Odd Weird Number Counterexample Search",
+      "shards_completed": 200,
+      "num_shards": 200,
+      "start_index": 1,
+      "shard_size": 25000,
+      "end_index": 5000000,
+      "total_span": 5000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1135_collatz": {
+      "name": "Erdős Problem #1135 ($500 Prize): Collatz Non-Trivial Cycle / Divergence Search",
+      "shards_completed": 200,
+      "num_shards": 200,
+      "start_index": 1000000000,
+      "shard_size": 5000000,
+      "end_index": 1999999999,
+      "total_span": 1000000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_470_wave2": {
+      "name": "Erdős Problem #470 Wave 2 ($10 Prize): Odd Weird Search on 23205*(2k+1) Family",
+      "shards_completed": 200,
+      "num_shards": 200,
+      "start_index": 1,
+      "shard_size": 50000,
+      "end_index": 10000000,
+      "total_span": 10000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1052_unitary_perfect": {
+      "name": "Erdős Problem #1052 ($10 Prize): Search for 6th Unitary Perfect Number (60k Family)",
+      "shards_completed": 200,
+      "num_shards": 200,
+      "start_index": 1,
+      "shard_size": 500000,
+      "end_index": 100000000,
+      "total_span": 100000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_fifth_powers": {
+      "name": "Erdős Problem #324 (Open): Counterexample Search for a^5 + b^5 = c^5 + d^5 (b=5..1004)",
+      "shards_completed": 200,
+      "num_shards": 200,
+      "start_index": 5,
+      "shard_size": 5,
+      "end_index": 1004,
+      "total_span": 1000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1135_trillion_wave3": {
+      "name": "Erdős Problem #1135 Wave 3 ($500 Prize): Trillion-Scale Collatz Cycle Search (10^12+)",
+      "shards_completed": 300,
+      "num_shards": 300,
+      "start_index": 1000000000000,
+      "shard_size": 10000000,
+      "end_index": 1002999999999,
+      "total_span": 3000000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave2_deep": {
+      "name": "Erdős Problem #324 Wave 2 (Open): Deep Search for a^5 + b^5 = c^5 + d^5 (b=1005..2504)",
+      "shards_completed": 300,
+      "num_shards": 300,
+      "start_index": 1005,
+      "shard_size": 5,
+      "end_index": 2504,
+      "total_span": 1500,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1059_factorial_primes": {
+      "name": "Erdős Problem #1059 (Open): Large Primes p Where All p - k! Are Composite (10M..50M)",
+      "shards_completed": 200,
+      "num_shards": 200,
+      "start_index": 10000000,
+      "shard_size": 200000,
+      "end_index": 49999999,
+      "total_span": 40000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_396_central_binom": {
+      "name": "Erdős Problem #396 (Open): Search for k=8,9,10 Witnesses n(n-1)..(n-k) | C(2n,n)",
+      "shards_completed": 200,
+      "num_shards": 200,
+      "start_index": 100000,
+      "shard_size": 250000,
+      "end_index": 50099999,
+      "total_span": 50000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave3_cpp": {
+      "name": "Erdős Problem #324 Wave 3 (C++17 u128): Ultra-Deep Search for a^5 + b^5 = c^5 + d^5 (b=2505..5504)",
+      "shards_completed": 300,
+      "num_shards": 300,
+      "start_index": 2505,
+      "shard_size": 10,
+      "end_index": 5504,
+      "total_span": 3000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1135_10trillion_wave4": {
+      "name": "Erdős Problem #1135 Wave 4 ($500 Prize, C++17): 10-Trillion Scale Collatz (10^13+, 15B numbers)",
+      "shards_completed": 300,
+      "num_shards": 300,
+      "start_index": 10000000000000,
+      "shard_size": 50000000,
+      "end_index": 10014999999999,
+      "total_span": 15000000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1052_wave2_deep": {
+      "name": "Erdős Problem #1052 Wave 2 ($10 Prize): Unitary Perfect Search (60k, k=100M..300M)",
+      "shards_completed": 200,
+      "num_shards": 200,
+      "start_index": 100000001,
+      "shard_size": 1000000,
+      "end_index": 300000000,
+      "total_span": 200000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave4_b10504": {
+      "name": "Erdős Problem #324 Wave 4 (C++17 u128): Ultra-Deep Search b=5505..10504",
+      "shards_completed": 250,
+      "num_shards": 250,
+      "start_index": 5505,
+      "shard_size": 20,
+      "end_index": 10504,
+      "total_span": 5000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1135_100trillion_wave5": {
+      "name": "Erdős Problem #1135 Wave 5 ($500 Prize, C++17): 100-Trillion Scale Collatz (10^14+, 60B numbers)",
+      "shards_completed": 300,
+      "num_shards": 300,
+      "start_index": 100000000000000,
+      "shard_size": 200000000,
+      "end_index": 100059999999999,
+      "total_span": 60000000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1135_quadrillion_wave6": {
+      "name": "Erdős Problem #1135 Wave 6 ($500 Prize, Fast Shards): Quadrillion Collatz (10^15+, 100M/shard)",
+      "shards_completed": 300,
+      "num_shards": 300,
+      "start_index": 1000000000000000,
+      "shard_size": 100000000,
+      "end_index": 1000029999999999,
+      "total_span": 30000000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    }
+  }
+}
