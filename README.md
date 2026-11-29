@@ -37,23 +37,25 @@ Using Kummer's carry theorem over ~40,000,000 $(n, k)$ pairs ($n \ge 2k$), we ex
 
 ---
 
-## 3. Open Erdős Problem #727 — Exact Solutions of $((n+k)!)^2 \mid (2n)!$ up to $n = 200{,}000$
+## 3. Open Erdős Problem #727 — Exact Solutions of $((n+k)!)^2 \mid (2n)!$ up to $n = 400{,}000$
 
 Using Legendre's $p$-adic valuation formula over all primes $p \le n + k$:
-- **$k = 2$**: **1,981** exact solutions in $[1, 200{,}000]$ (smallest: `[208, 458, 987, 1220, 1455]`, largest: `[199708, 199726, 199836]`).
-- **$k = 3$**: **152** exact solutions in $[1, 200{,}000]$ (smallest: `[3475, 8174, 8175, 15195, 16168]`, largest: `[196415, 196469, 197489]`).
-- Full dataset: [`data/erdos_727_solutions_up_to_200k.json`](data/erdos_727_solutions_up_to_200k.json)
+- **$k = 2$**: **4,324** exact solutions in $[1, 400{,}000]$ (smallest: `[208, 458, 987, 1220, 1455]`, largest: `[399762, 399844, 399874]`).
+- **$k = 3$**: **329** exact solutions in $[1, 400{,}000]$ (smallest: `[3475, 8174, 8175, 15195, 16168]`, largest: `[393392, 394011, 399761]`).
+- Full datasets:
+  - Up to 400k: [`data/erdos_727_solutions_up_to_400k.json`](data/erdos_727_solutions_up_to_400k.json)
+  - Up to 200k (archive): [`data/erdos_727_solutions_up_to_200k.json`](data/erdos_727_solutions_up_to_200k.json)
 
 ---
 
 ## 4. Large-Scale Verification Bounds Across Open Erdős Problems
 
-In addition to the deterministic censuses above, our distributed cluster has completed **15 full verification campaigns (3,950 shards)** across six open Erdős problems with zero counterexamples found:
+In addition to the deterministic censuses above, our distributed cluster has completed **22 full verification campaigns (7,450 shards)** across six open Erdős problems with zero counterexamples found:
 
 | Erdős Problem | Target Property | Completed Shards | Verified Range / Span | Outcome |
 | :--- | :--- | ---: | :--- | :--- |
-| **#1135** (Collatz) | Non-trivial cycle / divergence | 1,400 / 1,400 | $10^9$–$2{\times}10^9$, $10^{12}+$, $10^{13}+$, $10^{14}+$, $10^{15}+$ (**109,000,000,000** numbers checked) | 0 counterexamples |
-| **#324** (Fifth Powers) | Distinctness of $a^5 + b^5$ sums | 1,050 / 1,050 | $b \in [5, 10{,}504]$ (all pairs $a < b$) | 0 collisions |
+| **#1135** (Collatz) | Non-trivial cycle / divergence | 2,900 / 2,900 | $10^9$–$2{\times}10^9$, $10^{12}+$, $10^{13}+$, $10^{14}+$, $10^{15}+$, $10^{16}+$ (**259,000,000,000** numbers checked) | 0 counterexamples |
+| **#324** (Fifth Powers) | Distinctness of $a^5 + b^5$ sums | 3,050 / 3,050 | $b \in [5, 14{,}504]$ (all pairs $a < b$) | 0 collisions |
 | **#1052** (Unitary Perfect) | Unitary perfect numbers | 400 / 400 | $n \in [1, 300{,}000{,}000]$ (parametrized search) | 0 new solutions |
 | **#470** (Odd Weird) | Odd weird numbers | 400 / 400 | Base search + $23205(2k+1)$ family ($15{,}000{,}000$ candidates) | 0 counterexamples |
 | **#1059** (Factorial Primes) | $p - k!$ prime-free gaps | 200 / 200 | $p \in [10^7, 5{\times}10^7)$ (40M span) | 0 counterexamples |

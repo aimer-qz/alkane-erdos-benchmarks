@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 21:51:24 +08:00",
+  "generated_at": "2026-11-29 13:07:07 +08:00",
   "completed_track_a_campaigns": {
     "track_a_erdos_470_odd_weird": {
       "name": "Erdős Problem #470 ($10 Prize): Odd Weird Number Counterexample Search",
@@ -163,6 +163,83 @@
       "shard_size": 100000000,
       "end_index": 1000029999999999,
       "total_span": 30000000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave5_fine": {
+      "name": "Erdős Problem #324 Wave 5 Fine (Fast Shards, 2 b/shard): b=10505..11504",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 10505,
+      "shard_size": 2,
+      "end_index": 11504,
+      "total_span": 1000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave6_fine": {
+      "name": "Erdős Problem #324 Wave 6 Fine (Fast Shards, 2 b/shard): b=11505..12504",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 11505,
+      "shard_size": 2,
+      "end_index": 12504,
+      "total_span": 1000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1135_10quadrillion_wave7": {
+      "name": "Erdős Problem #1135 Wave 7 ($500 Prize, Fast C++17): 10^16+ Scale Collatz (50B numbers)",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 10000000000000000,
+      "shard_size": 100000000,
+      "end_index": 10000049999999999,
+      "total_span": 50000000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave7_fine": {
+      "name": "Erdős Problem #324 Wave 7 Fine (Fast Shards, 2 b/shard): b=12505..13504",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 12505,
+      "shard_size": 2,
+      "end_index": 13504,
+      "total_span": 1000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave8_fine": {
+      "name": "Erdős Problem #324 Wave 8 Fine (Fast Shards, 2 b/shard): b=13505..14504",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 13505,
+      "shard_size": 2,
+      "end_index": 14504,
+      "total_span": 1000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1135_10quadrillion_wave8": {
+      "name": "Erdős Problem #1135 Wave 8 ($500 Prize, Fast C++17): 10^16+50B Scale Collatz (50B numbers)",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 10000050000000000,
+      "shard_size": 100000000,
+      "end_index": 10000099999999999,
+      "total_span": 50000000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1135_10quadrillion_wave9": {
+      "name": "Erdős Problem #1135 Wave 9 ($500 Prize, Fast C++17): 10^16+100B Scale Collatz (50B numbers)",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 10000100000000000,
+      "shard_size": 100000000,
+      "end_index": 10000149999999999,
+      "total_span": 50000000000,
       "hits_total": 0,
       "breakthroughs": 0
     }
