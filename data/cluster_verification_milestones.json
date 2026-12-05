@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 13:07:07 +08:00",
+  "generated_at": "2026-12-05 14:44:00 +08:00",
   "completed_track_a_campaigns": {
     "track_a_erdos_470_odd_weird": {
       "name": "Erdős Problem #470 ($10 Prize): Odd Weird Number Counterexample Search",
@@ -242,6 +242,133 @@
       "total_span": 50000000000,
       "hits_total": 0,
       "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave9_fine": {
+      "name": "Erdős Problem #324 Wave 9 Fine (Fast Shards, 2 b/shard): b=14505..15504",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 14505,
+      "shard_size": 2,
+      "end_index": 15504,
+      "total_span": 1000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave10_fine": {
+      "name": "Erdős Problem #324 Wave 10 Fine (Fast Shards, 2 b/shard): b=15505..16504",
+      "shards_completed": 508,
+      "num_shards": 500,
+      "start_index": 15505,
+      "shard_size": 2,
+      "end_index": 16504,
+      "total_span": 1000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1135_10quadrillion_wave10": {
+      "name": "Erdős Problem #1135 Wave 10 ($500 Prize, Fast C++17): 10^16+150B Scale Collatz (50B numbers)",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 10000150000000000,
+      "shard_size": 100000000,
+      "end_index": 10000199999999999,
+      "total_span": 50000000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_1135_10quadrillion_wave11": {
+      "name": "Erdős Problem #1135 Wave 11 ($500 Prize, Fast C++17): 10^16+200B Scale Collatz (50B numbers)",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 10000200000000000,
+      "shard_size": 100000000,
+      "end_index": 10000249999999999,
+      "total_span": 50000000000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave11_fine": {
+      "name": "Erdős Problem #324 Wave 11 Fine (Fast Shards, 2 b/shard): b=16505..17504",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 16505,
+      "shard_size": 2,
+      "end_index": 17504,
+      "total_span": 1000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_7_odd_covering": {
+      "name": "Erdős Problem #7 ($2,000 Selfridge Open Prize): Distinct Odd Covering Systems Bitmask & SA Search",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 0,
+      "shard_size": 1,
+      "end_index": 499,
+      "total_span": 500,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_7_odd_covering_wave2": {
+      "name": "Erdős Problem #7 Wave 2 ($2,000 Selfridge Open): M=675,675 (95 Odd Moduli, Reciprocal Sum 1.466)",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 0,
+      "shard_size": 1,
+      "end_index": 499,
+      "total_span": 500,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_7_deep_25s": {
+      "name": "Erdős Problem #7 Deep 25s ($2,000 Selfridge Open): M=675,675 & M=2,027,025 (Up to 119 Odd Moduli)",
+      "shards_completed": 1000,
+      "num_shards": 1000,
+      "start_index": 0,
+      "shard_size": 1,
+      "end_index": 999,
+      "total_span": 1000,
+      "hits_total": 0,
+      "breakthroughs": 0
+    },
+    "track_a_erdos_324_wave12_fine": {
+      "name": "Erdős Problem #324 Wave 12 Fine (Fast Shards, 2 b/shard): b=17505..18504",
+      "shards_completed": 500,
+      "num_shards": 500,
+      "start_index": 17505,
+      "shard_size": 2,
+      "end_index": 18504,
+      "total_span": 1000,
+      "hits_total": 0,
+      "breakthroughs": 0
     }
-  }
+  },
+  "completed_alkane_c21_to_c30": {
+    "total_shards": 610,
+    "engines": {
+      "cpp17": 610
+    },
+    "grand_total_trees": 6713723510,
+    "verified_extremal_trees": 140,
+    "per_n_counts": {
+      "21": 910726,
+      "22": 2278658,
+      "23": 5731580,
+      "24": 14490245,
+      "25": 36797588,
+      "26": 93839412,
+      "27": 240215803,
+      "28": 617105614,
+      "29": 1590507121,
+      "30": 4111846763
+    }
+  },
+  "completed_erdos_727_up_to_21_5M": {
+    "k2_count_1_to_21.5M": 279780,
+    "k3_count_1_to_21.5M": 27028,
+    "k4_count_1.5M_to_21.5M": 2190,
+    "k5_count_1.5M_to_21.5M": 137
+  },
+  "erdos_324_extended_bound": "b in [5, 18504], 0 collisions (waves 1..12 complete)",
+  "erdos_1135_extended_bound": "259,000,000,000+ numbers checked across 10^9..10^16+150B, 0 counterexamples"
 }
