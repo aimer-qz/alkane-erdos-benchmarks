@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 14:44:00 +08:00",
+  "generated_at": "2026-12-08 21:10:00 +08:00",
   "completed_track_a_campaigns": {
     "track_a_erdos_470_odd_weird": {
       "name": "Erdős Problem #470 ($10 Prize): Odd Weird Number Counterexample Search",
@@ -363,12 +363,42 @@
       "30": 4111846763
     }
   },
+  "completed_alkane_c31_to_c35": {
+    "total_shards": 2950,
+    "engines": {
+      "cpp17_v2": 2950
+    },
+    "grand_total_trees": 792994846711,
+    "verified_extremal_trees": 70,
+    "per_n_counts": {
+      "31": 10660307791,
+      "32": 27711253769,
+      "33": 72214088660,
+      "34": 188626236139,
+      "35": 493782952902
+    }
+  },
+  "completed_alkane_c5_to_c35_total_trees": 799709188266,
   "completed_erdos_727_up_to_21_5M": {
     "k2_count_1_to_21.5M": 279780,
     "k3_count_1_to_21.5M": 27028,
     "k4_count_1.5M_to_21.5M": 2190,
     "k5_count_1.5M_to_21.5M": 137
   },
+  "completed_erdos_727_wave10_31_5M_to_41_5M": {
+    "span_inclusive": [
+      31500001,
+      41500000
+    ],
+    "shards_completed": 500,
+    "k2_count": 143250,
+    "k3_count": 14952,
+    "k4_count": 1477,
+    "k5_count": 116,
+    "largest_k5": 41102955,
+    "note": "Disjoint segment ahead of wave9 (21.5M..31.5M), which is still executing on cluster"
+  },
+  "completed_erdos_7_cpp_v2_shards": 2000,
   "erdos_324_extended_bound": "b in [5, 18504], 0 collisions (waves 1..12 complete)",
-  "erdos_1135_extended_bound": "259,000,000,000+ numbers checked across 10^9..10^16+150B, 0 counterexamples"
+  "erdos_1135_extended_bound": "359,000,000,000+ numbers checked across 10^9..10^16+250B, 0 counterexamples"
 }
