@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 21:10:00 +08:00",
+  "generated_at": "2026-12-09 12:45:47 +08:00",
   "completed_track_a_campaigns": {
     "track_a_erdos_470_odd_weird": {
       "name": "Erdős Problem #470 ($10 Prize): Odd Weird Number Counterexample Search",
@@ -396,9 +396,28 @@
     "k4_count": 1477,
     "k5_count": 116,
     "largest_k5": 41102955,
-    "note": "Disjoint segment ahead of wave9 (21.5M..31.5M), which is still executing on cluster"
+    "note": "Merged into contiguous verified 1..61.5M census after Wave 9 (21.5M..31.5M) completed."
   },
   "completed_erdos_7_cpp_v2_shards": 2000,
   "erdos_324_extended_bound": "b in [5, 18504], 0 collisions (waves 1..12 complete)",
-  "erdos_1135_extended_bound": "359,000,000,000+ numbers checked across 10^9..10^16+250B, 0 counterexamples"
+  "erdos_1135_extended_bound": "359,000,000,000+ numbers checked across 10^9..10^16+250B, 0 counterexamples",
+  "completed_erdos_727_up_to_61_5M": {
+    "k2_k3_span_inclusive": [
+      1,
+      61500000
+    ],
+    "k4_k5_k6_span_inclusive": [
+      1500001,
+      61500000
+    ],
+    "k2_count_1_to_61.5M": 824819,
+    "k3_count_1_to_61.5M": 82721,
+    "k4_count_1.5M_to_61.5M": 7402,
+    "k5_count_1.5M_to_61.5M": 547,
+    "k6_count_1.5M_to_61.5M": 31,
+    "k7_count_1.5M_to_61.5M": 0,
+    "largest_k5": 61494337,
+    "largest_k6": 60699855,
+    "dataset": "data/erdos_727_census_up_to_61.5m_summary.json"
+  }
 }

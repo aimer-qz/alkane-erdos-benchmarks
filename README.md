@@ -72,23 +72,32 @@ Using Kummer's carry theorem over ~40,000,000 $(n, k)$ pairs ($n \ge 2k$), we ex
 
 ## 3. Open Erdős Problem #727 — Exact Census of $((n+k)!)^2 \mid (2n)!$
 
-### 3.1 Contiguous Span up to $n = 21{,}500{,}000$
-Extended via our C++17 Legendre $p$-adic valuation sieve from $n = 800{,}000$ to **$n = 21{,}500{,}000$**:
-- **$k = 2$** ($n \in [1, 21{,}500{,}000]$): **279,780** exact solutions
-- **$k = 3$** ($n \in [1, 21{,}500{,}000]$): **27,028** exact solutions
-- **$k = 4$** ($n \in [1{,}500{,}001, 21{,}500{,}000]$): **2,190** exact solutions
-- **$k = 5$** ($n \in [1{,}500{,}001, 21{,}500{,}000]$): **137** exact solutions (largest in span: `21477143`)
+### 3.1 Contiguous Span up to $n = 61{,}500{,}000$ ($k = 2..6$)
+With Wave 9 ($21.5\text{M}$–$31.5\text{M}$) completed alongside Waves 10–12 ($31.5\text{M}$–$61.5\text{M}$), our C++17 Legendre $p$-adic valuation sieve now covers the **contiguous interval $n \in [1, 61{,}500{,}000]$**:
 
-### 3.2 Disjoint Wave 10 Segment: $n \in [31{,}500{,}001,\; 41{,}500{,}000]$ (500/500 Shards Complete)
-*(Note: Wave 9 covering $n \in [21{,}500{,}001, 31{,}500{,}000]$ is currently executing on the cluster; Wave 10 below is reported strictly for its verified 10M segment without bridging the pending gap.)*
-- **$k = 2$**: **143,250** exact solutions
-- **$k = 3$**: **14,952** exact solutions
-- **$k = 4$**: **1,477** exact solutions
-- **$k = 5$**: **116** exact solutions (all 116 independently verified in pure Python; largest in span: `41102955`)
+- **$k = 2$** ($n \in [1, 61{,}500{,}000]$): **824,819** exact solutions
+- **$k = 3$** ($n \in [1, 61{,}500{,}000]$): **82,721** exact solutions
+- **$k = 4$** ($n \in [1{,}500{,}001, 61{,}500{,}000]$): **7,402** exact solutions
+- **$k = 5$** ($n \in [1{,}500{,}001, 61{,}500{,}000]$): **547** exact solutions (largest in span: `61494337`)
+- **$k = 6$** ($n \in [1{,}500{,}001, 61{,}500{,}000]$): **31** exact solutions (exhaustive pure-Python check over all $k = 5$ witnesses; includes the consecutive pair `30978449, 30978450`; largest: `60699855`; **$k = 7$**: **0** solutions in span)
+
+| Wave / Segment | Span ($n$) | $k = 2$ | $k = 3$ | $k = 4$ | $k = 5$ | $k = 6$ |
+| :--- | :---: | ---: | ---: | ---: | ---: | ---: |
+| Up to 800k + Waves 5–6 | $1\text{–}1{,}500{,}000$ | 17,531 | 1,445 | — | — | — |
+| Wave 7 | $1{,}500{,}001\text{–}11{,}500{,}000$ | 128,652 | 12,419 | 1,053 | 67 | 2 |
+| Wave 8 | $11{,}500{,}001\text{–}21{,}500{,}000$ | 133,597 | 13,164 | 1,137 | 70 | 5 |
+| Wave 9 | $21{,}500{,}001\text{–}31{,}500{,}000$ | 134,812 | 13,594 | 1,248 | 112 | 11 |
+| Wave 10 | $31{,}500{,}001\text{–}41{,}500{,}000$ | 143,250 | 14,952 | 1,477 | 116 | 5 |
+| Wave 11 | $41{,}500{,}001\text{–}51{,}500{,}000$ | 133,227 | 13,466 | 1,233 | 88 | 2 |
+| Wave 12 | $51{,}500{,}001\text{–}61{,}500{,}000$ | 133,750 | 13,681 | 1,254 | 94 | 6 |
+| **Contiguous Total** | **$1\text{–}61{,}500{,}000$** | **824,819** | **82,721** | **7,402** | **547** | **31** |
+
+All **7,402** $k=4$ solutions and **547** $k=5$ solutions (plus $k=4 \to k=5 \to k=6 \to k=7$ boundary transitions and 200 $k=2/3$ spot checks) passed an independent pure-Python Legendre $p$-adic valuation verifier (`error = 0`).
 
 Datasets:
-- Wave 10 (`31.5M..41.5M`, full $k=4, 5$ solution lists): [`data/erdos_727_wave10_31.5m_to_41.5m_summary.json`](data/erdos_727_wave10_31.5m_to_41.5m_summary.json)
-- Up to 21.5M summary + full $k=4, 5$ solution lists (`1.5M..21.5M`): [`data/erdos_727_census_up_to_21.5m_summary.json`](data/erdos_727_census_up_to_21.5m_summary.json)
+- Contiguous 61.5M census + full $k=4, 5, 6$ solution lists (`1.5M..61.5M`): [`data/erdos_727_census_up_to_61.5m_summary.json`](data/erdos_727_census_up_to_61.5m_summary.json)
+- Legacy 21.5M census (`1.5M..21.5M`): [`data/erdos_727_census_up_to_21.5m_summary.json`](data/erdos_727_census_up_to_21.5m_summary.json)
+- Legacy Wave 10 segment (`31.5M..41.5M`): [`data/erdos_727_wave10_31.5m_to_41.5m_summary.json`](data/erdos_727_wave10_31.5m_to_41.5m_summary.json)
 - Up to 800k explicit $k=2, 3$ lists: [`data/erdos_727_solutions_up_to_800k.json`](data/erdos_727_solutions_up_to_800k.json)
 
 ---
